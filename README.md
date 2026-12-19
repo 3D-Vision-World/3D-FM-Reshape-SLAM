@@ -12,7 +12,7 @@
 - (Memo3R) Memory Matters: A Diagnostic Memory Benchmark for Online 3D Reconstruction, *arXiv 2026*. [[Paper](https://arxiv.org/pdf/2612.04706)]
 
 
-## 3D Geometric Foundation Models (3R)
+## 3D Geometric Foundation Models (3DFM)
 
 - DUSt3R: Geometric 3D Vision Made Easy, *CVPR 2024*. [[Paper](https://openaccess.thecvf.com/content/CVPR2024/papers/Wang_DUSt3R_Geometric_3D_Vision_Made_Easy_CVPR_2024_paper.pdf)] [[Code](https://github.com/naver/dust3r)] [[Website](https://dust3r.europe.naverlabs.com/)]
 - Monst3r: A simple approach for estimating geometry in the presence of motion, *ICLR 2025*. [[Paper](https://arxiv.org/pdf/2410.03825)] [[Code](https://github.com/Junyi42/monst3r)] [[Website](https://monst3r-project.github.io/)]
@@ -159,6 +159,7 @@ A method with several inference modes is listed under the class of its main conf
 - VIREO: Visual-Inertial-based Reconstruction with Euclidean-Distance Optimization, *ACCV, 2026*. [[Paper](https://arxiv.org/pdf/2612.19402)]
 - CROSS 2: Multi-Session Mapping with Change-Robust Relocalization, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2612.23926)]
 - On-the-Fly S3D: Online Open-Vocabulary Semantic 3D Reconstruction from UAV Imagery, *arXiv, 2026*. [[Paper](https://arxiv.org/pdf/2612.24560)] [[Website](https://on-the-fly-s3d.pages.dev/)]
+- WildSLAM: Toward SLAM in the Wild by Grounding 3D Foundation Priors, *arXiv, 2026*. [[Paper](https://github.com/Minagami-Yuki/WildSLAM/blob/main/dist/assets/paper.pdf)] [[Website](https://minagami-yuki.github.io/WildSLAM/)]
 
 ### Class B: 3DFM-Driven Local Geometry
 
